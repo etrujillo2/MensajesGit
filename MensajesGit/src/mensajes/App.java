@@ -7,7 +7,7 @@ package mensajes;
 			despedirse();
 }
 		static void mostrarMensaje() {
-			System.out.println("Bienvenido a la aplicación");
+			System.out.println("Bienvenido a MensajesGit");
 		}
 		static void despedirse() {
 	System.out.println("Hasta pronto");
